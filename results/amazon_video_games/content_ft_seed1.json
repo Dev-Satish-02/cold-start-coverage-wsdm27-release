@@ -1,0 +1,250 @@
+{
+  "model": "ContentSASRec",
+  "checkpoint": "checkpoints/amazon_video_games_content_ft_seed1",
+  "seed": 1,
+  "encoder": "checkpoints/encoders/amazon_video_games_bge_small_ft",
+  "availability": "all",
+  "alpha": 0.1,
+  "n_catalog": 137249,
+  "mean_available": 137249.0,
+  "m6_window": 0.1,
+  "item_bucket_edges": [
+    0.0,
+    61.0,
+    452.0,
+    Infinity
+  ],
+  "methods": {
+    "M1_standard": {
+      "thresholds": {
+        "zero_shot": 0.999453918717581,
+        "cold": 0.999453918717581,
+        "medium": 0.999453918717581,
+        "warm": 0.999453918717581
+      },
+      "coverage": {
+        "marginal": 0.9389946273063157,
+        "by_item_bucket": {
+          "zero_shot": {
+            "n": 22826,
+            "coverage": 0.940024533426794
+          },
+          "cold": {
+            "n": 264642,
+            "coverage": 0.9191473764557402
+          },
+          "medium": {
+            "n": 219761,
+            "coverage": 0.9292049089692893
+          },
+          "warm": {
+            "n": 186464,
+            "coverage": 0.9785749528059036
+          }
+        },
+        "by_user_bucket": {
+          "zero_shot": {
+            "n": 408580,
+            "coverage": 0.9047652846443781
+          },
+          "cold": {
+            "n": 121146,
+            "coverage": 0.9885510045729946
+          },
+          "medium": {
+            "n": 83001,
+            "coverage": 0.9873856941482633
+          },
+          "warm": {
+            "n": 80966,
+            "coverage": 0.9879702591211126
+          }
+        },
+        "worst_gap_all_buckets": -0.01914737645574016,
+        "worst_gap_cold_medium_warm": -0.01914737645574016,
+        "n": 693693
+      },
+      "set_size": {
+        "mean": 86856.29364,
+        "median": 84246.0,
+        "mean_frac_of_catalog": 0.6328373513832524
+      },
+      "label_inclusion_agreement": 1.0
+    },
+    "M2_mondrian_item": {
+      "thresholds": {
+        "zero_shot": 0.9994408323882915,
+        "cold": 0.9998774965940092,
+        "medium": 0.9992803243372173,
+        "warm": 0.9873528442971065
+      },
+      "coverage": {
+        "marginal": 0.9119567301385483,
+        "by_item_bucket": {
+          "zero_shot": {
+            "n": 22826,
+            "coverage": 0.9387102427056865
+          },
+          "cold": {
+            "n": 264642,
+            "coverage": 0.9699594168726052
+          },
+          "medium": {
+            "n": 219761,
+            "coverage": 0.916208972474643
+          },
+          "warm": {
+            "n": 186464,
+            "coverage": 0.8213488930839197
+          }
+        },
+        "by_user_bucket": {
+          "zero_shot": {
+            "n": 408580,
+            "coverage": 0.8613564051103823
+          },
+          "cold": {
+            "n": 121146,
+            "coverage": 0.9837881564393377
+          },
+          "medium": {
+            "n": 83001,
+            "coverage": 0.9843857302924062
+          },
+          "warm": {
+            "n": 80966,
+            "coverage": 0.9855741916359954
+          }
+        },
+        "worst_gap_all_buckets": 0.07865110691608035,
+        "worst_gap_cold_medium_warm": 0.07865110691608035,
+        "n": 693693
+      },
+      "set_size": {
+        "mean": 105772.9892,
+        "median": 104777.0,
+        "mean_frac_of_catalog": 0.7706649170485759
+      },
+      "label_inclusion_agreement": 0.99998
+    },
+    "M6_mondrian_window": {
+      "thresholds": {
+        "zero_shot": 0.999178559256837,
+        "cold": 0.9996527140021847,
+        "medium": 0.9994943689396116,
+        "warm": 0.9911369764083133
+      },
+      "coverage": {
+        "marginal": 0.9211538821928432,
+        "by_item_bucket": {
+          "zero_shot": {
+            "n": 22826,
+            "coverage": 0.9094891790063963
+          },
+          "cold": {
+            "n": 264642,
+            "coverage": 0.9413207276244889
+          },
+          "medium": {
+            "n": 219761,
+            "coverage": 0.9319442485245335
+          },
+          "warm": {
+            "n": 186464,
+            "coverage": 0.8812424918482924
+          }
+        },
+        "by_user_bucket": {
+          "zero_shot": {
+            "n": 408580,
+            "coverage": 0.8770497821724019
+          },
+          "cold": {
+            "n": 121146,
+            "coverage": 0.9841926270780711
+          },
+          "medium": {
+            "n": 83001,
+            "coverage": 0.9841809134829701
+          },
+          "warm": {
+            "n": 80966,
+            "coverage": 0.9847837363831732
+          }
+        },
+        "worst_gap_all_buckets": 0.018757508151707625,
+        "worst_gap_cold_medium_warm": 0.018757508151707625,
+        "n": 693693
+      },
+      "set_size": {
+        "mean": 92574.18534,
+        "median": 90564.0,
+        "mean_frac_of_catalog": 0.6744980680369257
+      },
+      "label_inclusion_agreement": 0.99914
+    }
+  },
+  "floor_check": {
+    "zero_shot": {
+      "n_instances": 20000,
+      "mean_n_bucket": 11435.16385,
+      "floor_size": 10291.647465000002,
+      "observed_bucket_set_size": 10138.8015,
+      "floor_ratio": 0.9851485424933372,
+      "rank_ks_statistic": 0.11853816553116325,
+      "rank_ks_pvalue": 2.5427578498416006e-245,
+      "rank_median": 3135.0,
+      "rank_median_frac": 0.38387503047046395
+    },
+    "cold": {
+      "n_instances": 20000,
+      "mean_n_bucket": 115233.15355,
+      "floor_size": 103709.838195,
+      "observed_bucket_set_size": 73064.53315,
+      "floor_ratio": 0.704509180822563,
+      "rank_ks_statistic": 0.42600822734784793,
+      "rank_ks_pvalue": 0.0,
+      "rank_median": 17492.0,
+      "rank_median_frac": 0.1528376513942691
+    }
+  },
+  "top_k": {
+    "10": {
+      "zero_shot": 0.0,
+      "cold": 1.8893448507795438e-05,
+      "medium": 0.0007508156588293646,
+      "warm": 0.01156791659516046
+    },
+    "100": {
+      "zero_shot": 0.0,
+      "cold": 0.00042699193627617686,
+      "medium": 0.0055423846815404005,
+      "warm": 0.06319182255019735
+    },
+    "1000": {
+      "zero_shot": 0.009200035047752563,
+      "cold": 0.01771071863120744,
+      "medium": 0.06205832700069621,
+      "warm": 0.26247425776557404
+    },
+    "10000": {
+      "zero_shot": 0.18728642775782003,
+      "cold": 0.22006333083939814,
+      "medium": 0.32204076246467755,
+      "warm": 0.6069857988673417
+    }
+  },
+  "list_length_for_target_coverage": {
+    "zero_shot": 76174,
+    "cold": 79975,
+    "medium": 75439,
+    "warm": 37461
+  },
+  "list_length_for_target_coverage_frac": {
+    "zero_shot": 0.5550058652522059,
+    "cold": 0.5827000561024124,
+    "medium": 0.549650634977304,
+    "warm": 0.2729418793579553
+  },
+  "runtime_seconds": 221.30240154266357
+}

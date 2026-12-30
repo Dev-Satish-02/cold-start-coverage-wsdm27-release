@@ -1,0 +1,175 @@
+{
+  "alpha": 0.1,
+  "k_reg": 51752,
+  "lambda_star": 1e-06,
+  "val_mean_set_size_by_lambda": {
+    "0.0": 51441.7554,
+    "1e-06": 51440.8988,
+    "1e-05": 51648.1548,
+    "0.0001": 51778.7296,
+    "0.001": 51757.3558,
+    "0.01": 51751.2666
+  },
+  "variants": {
+    "M1_APS": {
+      "coverage": {
+        "real_marginal": 0.8608276305172877,
+        "by_item_bucket": {
+          "cold": {
+            "n": 38402,
+            "coverage": 0.5399718764647674
+          },
+          "medium": {
+            "n": 88657,
+            "coverage": 0.8300303416537893
+          },
+          "warm": {
+            "n": 140645,
+            "coverage": 0.9678481282662021
+          }
+        },
+        "worst_item_bucket_gap": 0.3600281235352326,
+        "unk_marginal": 0.9999976525215439
+      },
+      "set_size": {
+        "mean": 50602.97984,
+        "median": 51682.0,
+        "mean_frac_of_candidates": 0.5323939466374884
+      },
+      "label_inclusion_agreement": 1.0
+    },
+    "M6_APS": {
+      "coverage": {
+        "real_marginal": 0.8953396288437976,
+        "by_item_bucket": {
+          "cold": {
+            "n": 38402,
+            "coverage": 0.8970105723660226
+          },
+          "medium": {
+            "n": 88657,
+            "coverage": 0.8927890634693256
+          },
+          "warm": {
+            "n": 140645,
+            "coverage": 0.8964911657008781
+          }
+        },
+        "worst_item_bucket_gap": 0.0072109365306743944,
+        "unk_marginal": 0.9252328111758754
+      },
+      "set_size": {
+        "mean": 85372.39334,
+        "median": 86104.0,
+        "mean_frac_of_candidates": 0.8982029431445164
+      },
+      "label_inclusion_agreement": 1.0,
+      "window": 0.01
+    },
+    "M1_RAPS": {
+      "coverage": {
+        "real_marginal": 0.8604951737740191,
+        "by_item_bucket": {
+          "cold": {
+            "n": 38402,
+            "coverage": 0.5358575074214884
+          },
+          "medium": {
+            "n": 88657,
+            "coverage": 0.8289587962597426
+          },
+          "warm": {
+            "n": 140645,
+            "coverage": 0.9690141846492943
+          }
+        },
+        "worst_item_bucket_gap": 0.3641424925785116,
+        "unk_marginal": 0.9999976525215439
+      },
+      "set_size": {
+        "mean": 50333.9645,
+        "median": 51733.0,
+        "mean_frac_of_candidates": 0.529563636267991
+      },
+      "label_inclusion_agreement": 1.0
+    },
+    "M6_RAPS": {
+      "coverage": {
+        "real_marginal": 0.8966657203478469,
+        "by_item_bucket": {
+          "cold": {
+            "n": 38402,
+            "coverage": 0.8988594344044581
+          },
+          "medium": {
+            "n": 88657,
+            "coverage": 0.8959924202262652
+          },
+          "warm": {
+            "n": 140645,
+            "coverage": 0.8964911657008781
+          }
+        },
+        "worst_item_bucket_gap": 0.004007579773734782,
+        "unk_marginal": 0.9252328111758754
+      },
+      "set_size": {
+        "mean": 85679.00418,
+        "median": 85702.0,
+        "mean_frac_of_candidates": 0.9014287957663497
+      },
+      "label_inclusion_agreement": 1.0,
+      "window": 0.01
+    }
+  },
+  "top_k": {
+    "10": {
+      "frac_of_catalog": 0.00010520999915832001,
+      "by_item_bucket": {
+        "cold": 0.0,
+        "medium": 0.0,
+        "warm": 0.013132354509580859
+      },
+      "real_marginal": 0.006899411290081582
+    },
+    "100": {
+      "frac_of_catalog": 0.0010520999915832,
+      "by_item_bucket": {
+        "cold": 0.0,
+        "medium": 0.0001917502284083603,
+        "warm": 0.07914963205233033
+      },
+      "real_marginal": 0.04164674416519738
+    },
+    "1000": {
+      "frac_of_catalog": 0.010520999915832,
+      "by_item_bucket": {
+        "cold": 0.00033852403520649965,
+        "medium": 0.015712239304285055,
+        "warm": 0.3117281097799424
+      },
+      "real_marginal": 0.16902623793443505
+    },
+    "10000": {
+      "frac_of_catalog": 0.10520999915832001,
+      "by_item_bucket": {
+        "cold": 0.05892922243633144,
+        "medium": 0.3534971857834125,
+        "warm": 0.7651036297059973
+      },
+      "real_marginal": 0.5274893165585871
+    }
+  },
+  "list_length_for_target_coverage": {
+    "cold": 85988,
+    "medium": 66548,
+    "warm": 19634
+  },
+  "list_length_for_target_coverage_frac": {
+    "cold": 0.9046797407625621,
+    "medium": 0.700151502398788,
+    "warm": 0.2065693123474455
+  },
+  "n_candidates": 95048,
+  "runtime_seconds": 146.01297903060913
+}

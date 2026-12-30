@@ -1,0 +1,46 @@
+{
+  "alpha": 0.1,
+  "n_clusters_grid": [
+    5,
+    10,
+    20,
+    50,
+    100
+  ],
+  "selected_n_clusters": 100,
+  "validation_deviations": {
+    "5": 0.08880641330166272,
+    "10": 0.07768408551068884,
+    "20": 0.07188836104513063,
+    "50": 0.06998812351543948,
+    "100": 0.06968527315914497
+  },
+  "n_items_with_profile": 20614,
+  "n_nonempty_clusters": 100,
+  "n_real_calib_rare_cluster": 0,
+  "marginal_coverage": 0.8802458123500839,
+  "real_target_only": {
+    "n": 3068320,
+    "marginal": 0.8686655889868071,
+    "by_item_coldness_bucket": {
+      "medium": {
+        "n": 1026049,
+        "coverage": 0.8383391046626428
+      },
+      "warm": {
+        "n": 1345240,
+        "coverage": 0.931365406916238
+      },
+      "cold": {
+        "n": 697031,
+        "coverage": 0.7922990512617086
+      }
+    },
+    "worst_item_bucket_gap": 0.10770094873829139
+  },
+  "unk_target_only": {
+    "n": 681695,
+    "marginal": 0.9323685812570137
+  },
+  "runtime_seconds": 160.0104420185089
+}

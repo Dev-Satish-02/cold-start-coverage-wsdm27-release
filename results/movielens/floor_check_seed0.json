@@ -1,0 +1,168 @@
+{
+  "alpha": 0.1,
+  "selected_window": 0.05,
+  "window_selection": {
+    "per_param": {
+      "0.002": {
+        "max_abs_dev": 0.025190023752969193,
+        "by_item_bucket": {
+          "cold": {
+            "n": 168400,
+            "coverage": 0.8748099762470308
+          },
+          "medium": {
+            "n": 242544,
+            "coverage": 0.8928318160828551
+          },
+          "warm": {
+            "n": 255680,
+            "coverage": 0.8993468397997497
+          }
+        },
+        "eligible": true
+      },
+      "0.005": {
+        "max_abs_dev": 0.024127078384798106,
+        "by_item_bucket": {
+          "cold": {
+            "n": 168400,
+            "coverage": 0.8758729216152019
+          },
+          "medium": {
+            "n": 242544,
+            "coverage": 0.8910960485520153
+          },
+          "warm": {
+            "n": 255680,
+            "coverage": 0.9047363892365456
+          }
+        },
+        "eligible": true
+      },
+      "0.01": {
+        "max_abs_dev": 0.00557600950118764,
+        "by_item_bucket": {
+          "cold": {
+            "n": 168400,
+            "coverage": 0.8944239904988124
+          },
+          "medium": {
+            "n": 242544,
+            "coverage": 0.8953509466323636
+          },
+          "warm": {
+            "n": 255680,
+            "coverage": 0.8993468397997497
+          }
+        },
+        "eligible": true
+      },
+      "0.02": {
+        "max_abs_dev": 0.00557600950118764,
+        "by_item_bucket": {
+          "cold": {
+            "n": 168400,
+            "coverage": 0.9055760095011877
+          },
+          "medium": {
+            "n": 242544,
+            "coverage": 0.9002160432746223
+          },
+          "warm": {
+            "n": 255680,
+            "coverage": 0.8973756257822277
+          }
+        },
+        "eligible": true
+      },
+      "0.05": {
+        "max_abs_dev": 0.0020807259073842843,
+        "by_item_bucket": {
+          "cold": {
+            "n": 168400,
+            "coverage": 0.8981532066508313
+          },
+          "medium": {
+            "n": 242544,
+            "coverage": 0.898871957253117
+          },
+          "warm": {
+            "n": 255680,
+            "coverage": 0.8979192740926157
+          }
+        },
+        "eligible": true
+      },
+      "0.1": {
+        "max_abs_dev": 0.0058254156769596,
+        "by_item_bucket": {
+          "cold": {
+            "n": 168400,
+            "coverage": 0.8941745843230404
+          },
+          "medium": {
+            "n": 242544,
+            "coverage": 0.8977381423576754
+          },
+          "warm": {
+            "n": 255680,
+            "coverage": 0.8983651439299124
+          }
+        },
+        "eligible": true
+      },
+      "0.2": {
+        "max_abs_dev": 0.009845605700712579,
+        "by_item_bucket": {
+          "cold": {
+            "n": 168400,
+            "coverage": 0.8901543942992874
+          },
+          "medium": {
+            "n": 242544,
+            "coverage": 0.894489247311828
+          },
+          "warm": {
+            "n": 255680,
+            "coverage": 0.8964486858573216
+          }
+        },
+        "eligible": true
+      },
+      "0.5": {
+        "max_abs_dev": 0.013942992874109272,
+        "by_item_bucket": {
+          "cold": {
+            "n": 168400,
+            "coverage": 0.8860570071258907
+          },
+          "medium": {
+            "n": 242544,
+            "coverage": 0.8877358334982519
+          },
+          "warm": {
+            "n": 255680,
+            "coverage": 0.8925297246558198
+          }
+        },
+        "eligible": true
+      }
+    },
+    "selected": 0.05,
+    "at_grid_boundary": false,
+    "excluded_by_min_effective_n": [],
+    "no_value_met_floor": false
+  },
+  "q_hat_cold": 0.9824186826081132,
+  "n_kept_cold_calib": 51824,
+  "n_instances": 20000,
+  "mean_n_cold_candidates": 20880.4829,
+  "theoretical_floor_size": 18792.43461,
+  "observed_cold_set_size": 6499.1534,
+  "floor_ratio": 0.34583881944394856,
+  "rank_ks_statistic": 0.6432329746348963,
+  "rank_ks_pvalue": 0.0,
+  "rank_mean": 2271.29205,
+  "rank_median": 716.5,
+  "runtime_seconds": 126.9784300327301
+}
