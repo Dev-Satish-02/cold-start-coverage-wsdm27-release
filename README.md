@@ -1,6 +1,6 @@
 # The Price of Cold-Start Coverage in Conformal Recommendation
 
-**Dev Satish, Digvijay Singh** (BITS Pilani)
+**Digvijay Singh, Dev Satish** (BITS Pilani)
 *WSDM 2027 (short paper), to appear.*
 
 Code accompanying the paper of the same title.
@@ -88,8 +88,13 @@ Run for `ds in movielens amazon_video_games` and seeds `s in 0 1 2`.
 
 **1. Train the ID-based SASRec**
 ```bash
-python scripts/train_sasrec.py --data-dir data/processed/$ds --out-dir checkpoints/${ds}_seed$s --seed $s --device auto
+# UNK replacement rates used in the paper: targets 1/|V|, history positions 0.3/|V|
+# movielens:          UNK_T=4.36e-05  UNK_H=1.3e-05
+# amazon_video_games: UNK_T=1.05e-05  UNK_H=3.1e-06
+python scripts/train_sasrec.py --data-dir data/processed/$ds --out-dir checkpoints/${ds}_seed$s --seed $s --device auto \
+    --unk-target-prob $UNK_T --unk-history-prob $UNK_H
 ```
+Always pass these two rates: the script's defaults are larger and do not reproduce the paper.
 
 **2. Main evaluation: all methods, the numbers in the paper's Tables 1-2 and Figure 1**
 ```bash
@@ -163,11 +168,12 @@ Released under the MIT License (see `LICENSE`).
 ## Citation
 
 ```bibtex
-@inproceedings{satish2027coldstart,
+@inproceedings{singh2027coldstart,
   title     = {The Price of Cold-Start Coverage in Conformal Recommendation},
-  author    = {Satish, Dev and Singh, Digvijay},
+  author    = {Singh, Digvijay and Satish, Dev},
   booktitle = {Proceedings of the ACM International Conference on Web Search and Data Mining (WSDM '27)},
   year      = {2027},
+  doi       = {10.1145/3862322.3877501},
   note      = {To appear}
 }
 ```
