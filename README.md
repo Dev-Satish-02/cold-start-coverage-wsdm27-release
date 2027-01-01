@@ -113,6 +113,8 @@ python scripts/clustered_cp_eval.py       --data-dir data/processed/$ds --checkp
 python scripts/online_eval.py             --data-dir data/processed/$ds --checkpoint-dir checkpoints/$ds --out results/$ds/online_lag_seed0.json --lag-days 0 1 7 14
 python scripts/raps_topk_eval.py          --data-dir data/processed/$ds --checkpoint-dir checkpoints/$ds --out results/$ds/raps_topk_seed0.json
 ```
+Figure 1 and its numbers average three seeds: also run `online_eval.py` with `--checkpoint-dir checkpoints/${ds}_seed$s --out results/$ds/online_lag_seed$s.json` for `s` in 1 and 2.
+
 (`--checkpoint-dir checkpoints/$ds` is the seed-0 checkpoint directory, e.g. `checkpoints/movielens_seed0` from step 1; point it there or rename the directory.)
 
 **4. Content-aware model**
